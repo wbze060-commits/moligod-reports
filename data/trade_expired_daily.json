@@ -2,13 +2,13 @@
   "schema_version": 1,
   "region": "CN",
   "kind": "daily",
-  "id": "daily-2026-12-15",
-  "generated_at": "2026-12-15T13:14:17.142774+08:00",
-  "valid_from": "2026-12-15T06:00:00+08:00",
-  "valid_until": "2026-12-15T18:59:59+08:00",
+  "id": "daily-2026-12-16",
+  "generated_at": "2026-12-15T19:39:42.961002+08:00",
+  "valid_from": "2026-12-16T06:00:00+08:00",
+  "valid_until": "2026-12-16T18:59:59+08:00",
   "fee_rate": 0.13,
   "sale_slippage": 0.02,
-  "quote_collected_at": "2026-12-15T05:14:15.789492Z",
+  "quote_collected_at": "2026-12-15T11:39:42.720404Z",
   "candidates": [
     {
       "buy_low": 261,
@@ -34,7 +34,7 @@
       "name": "蓝.300BLK",
       "grade": "3",
       "latest": 392.0,
-      "latest_bar_at": "2026-12-15T12:00:00+08:00",
+      "latest_bar_at": "2026-12-15T18:00:00+08:00",
       "qualified": false,
       "qualification": "回测样本或表现不足，仅观察"
     },
@@ -61,8 +61,8 @@
       "item_id": "1355",
       "name": "7.62x39mm PS",
       "grade": "3",
-      "latest": 506.0,
-      "latest_bar_at": "2026-12-15T12:00:00+08:00",
+      "latest": 536.0,
+      "latest_bar_at": "2026-12-15T18:00:00+08:00",
       "qualified": false,
       "qualification": "回测样本或表现不足，仅观察"
     },
@@ -90,7 +90,7 @@
       "name": ".357 Magnum FMJ",
       "grade": "4",
       "latest": 545.0,
-      "latest_bar_at": "2026-12-15T12:00:00+08:00",
+      "latest_bar_at": "2026-12-15T18:00:00+08:00",
       "qualified": false,
       "qualification": "回测样本或表现不足，仅观察"
     }
