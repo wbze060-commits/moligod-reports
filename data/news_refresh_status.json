@@ -1,8 +1,8 @@
 {
   "status": "manual_only",
   "region": "CN",
-  "checked_at": "2026-12-22T20:31:26.662927+00:00",
-  "last_success_at": "2026-12-22T20:31:26.662927+00:00",
+  "checked_at": "2026-12-23T20:08:32.892445+00:00",
+  "last_success_at": "2026-12-23T20:08:32.892445+00:00",
   "headline_count": 0,
   "message": "国服自动公告源暂不可用；只展示人工核验的官网链接。",
   "error": null
